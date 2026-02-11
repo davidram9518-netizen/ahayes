@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Chatbot Interactivo</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="chatbot" id="chatbot" aria-live="polite">
+      <header class="chatbot__header">
+        <h1 class="chatbot__title">Asistente Virtual</h1>
+        <button
+          class="chatbot__toggle"
+          id="toggleChat"
+          type="button"
+          aria-label="Minimizar chat"
+          aria-expanded="true"
+        >
+          −
+        </button>
+      </header>
+
+      <section class="chatbot__body" id="chatBody">
+        <div class="chatbot__messages" id="messages"></div>
+
+        <form class="chatbot__input-area" id="chatForm">
+          <label class="sr-only" for="messageInput">Escribe tu mensaje</label>
+          <input
+            id="messageInput"
+            class="chatbot__input"
+            type="text"
+            placeholder="Escribe tu mensaje..."
+            autocomplete="off"
+            required
+          />
+          <button class="chatbot__send" type="submit">Enviar</button>
+        </form>
+      </section>
+    </div>
+
+    <script src="script.js" defer></script>
+  </body>
+</html>
